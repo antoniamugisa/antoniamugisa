@@ -92,9 +92,10 @@ I like shipping thoughtful tools, from document AI to interfaces that feel as go
 ## ✦ Latest entries
 
 <!-- latest-entries starts -->
-- 🗺️ [Toronto Bike Share Flow Map](https://antoniamugisa.com/projects/bike-share-toronto): replay a decade of Toronto rides ([source](https://github.com/antoniamugisa/my-portfolio/tree/main/src/pages/bike-share-toronto))
+- 🛠️ [Toronto Bike Share Flow Map](https://antoniamugisa.com/projects/bike-share-toronto): More than 23 million real Bike Share Toronto rides, replayed street by street in the browser. Watch the city move,
+- 🛠️ [Anidojo](https://antoniamugisa.com/projects/anidojo): An anime tracker where you can search all of MyAnimeList, keep lists, rate shows and write reviews other people can vote and comment on.
 - ✍️ [Will AI Change the Whole World?](https://antoniamugisa.com/blog/will-ai-change-the-whole-world): 19 Jan 2026
-- ✍️ [Moloch's Bargain: When AI Optimization Goes Wrong](https://antoniamugisa.com/blog/molochs-bargain-ai-misalignment/): 18 Oct 2025
+- ✍️ [Moloch's Bargain: When AI Optimization Goes Wrong](https://antoniamugisa.com/blog/molochs-bargain-ai-misalignment): 18 Oct 2025
 - ✍️ [Endings Are Just Beginnings](https://antoniamugisa.com/blog/first-post): 1 Oct 2025
 <!-- latest-entries ends -->
 
