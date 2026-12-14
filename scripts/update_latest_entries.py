@@ -23,9 +23,28 @@ START = "<!-- latest-entries starts -->"
 END = "<!-- latest-entries ends -->"
 
 
+# One JS/TS string literal: '...', "..." or `...`, allowing backslash escapes.
+STR = r"""'(?:\\.|[^'\\])*'|"(?:\\.|[^"\\])*"|`(?:\\.|[^`\\])*`"""
+
+
+def unquote(lit):
+    body = lit[1:-1]
+    return re.sub(r"\\(.)", lambda m: {"n": " ", "t": " "}.get(m.group(1), m.group(1)), body)
+
+
 def field(text, name):
-    m = re.search(r"\b" + name + r"\s*:\s*(['\"])(.*?)\1", text, re.S)
-    return m.group(2).strip() if m else None
+    # Values may be split across adjacent literals joined with '+',
+    # e.g. description: "First part, " + "second part.", so capture the
+    # whole chain and concatenate it.
+    m = re.search(
+        r"\b" + name + r"\s*:\s*((?:" + STR + r")(?:\s*\+\s*(?:" + STR + r"))*)",
+        text,
+        re.S,
+    )
+    if not m:
+        return None
+    value = "".join(unquote(lit) for lit in re.findall(STR, m.group(1), re.S))
+    return re.sub(r"\s+", " ", value).strip()
 
 
 def read_dir(path):
@@ -56,7 +75,7 @@ def main():
         pid, title, date = field(t, "id"), field(t, "title"), field(t, "date")
         if pid and title:
             d = parse_date(date or "")
-            items.append((d, f"- ✍️ [{title}]({SITE}/blog/{pid}): {pretty(d)}".rstrip(": ")))
+            items.append((d, f"- [{title}]({SITE}/blog/{pid}): {pretty(d)}".rstrip(": ")))
     posts = sorted([i for i in items], key=lambda x: x[0], reverse=True)[:MAX_POSTS]
 
     projects = []
@@ -64,7 +83,7 @@ def main():
         pid, title, date = field(t, "id"), field(t, "title"), field(t, "date")
         desc = field(t, "description") or ""
         if pid and title:
-            projects.append((parse_date(date or ""), f"- 🛠️ [{title}]({SITE}/projects/{pid}): {desc}".rstrip(": ")))
+            projects.append((parse_date(date or ""), f"- [{title}]({SITE}/projects/{pid}): {desc}".rstrip(": ")))
     projects = sorted(projects, key=lambda x: x[0], reverse=True)[:MAX_PROJECTS]
 
     lines = [p[1] for p in projects] + [p[1] for p in posts]

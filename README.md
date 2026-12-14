@@ -2,16 +2,16 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/passport-dark.svg">
-  <img src="assets/passport-light.svg" width="100%" alt="Antonia Mugisa: software engineer at Compass Visas and student at Thompson Rivers University, based in Toronto. Entry stamps for Compass Visas, the Toronto Bike Share map, Anidojo and Emotif.">
+  <img src="assets/passport-light.svg" width="100%" alt="Antonia Mugisa: software engineer at Compass Visas, based in Toronto. Entry stamps for Compass Visas, the Toronto Bike Share map, Anidojo and Emotif.">
 </picture>
 
 </div>
 
-Hi, I'm Antonia 👋
+Hi, I'm Antonia.
 
-I'm a software engineer at [Compass Visas](https://compassvisas.com), where I help build the app the firm runs on: clients, employers, sales and attorneys working in one place to take a visa case from signed agreement to filed petition. I'm also a student at Thompson Rivers University.
+I'm a software engineer at [Compass Visas](https://compassvisas.com), where I help build the firm's internal app. Clients, employers, sales and attorneys use it to take a visa case from signed agreement to filed petition.
 
-I like shipping thoughtful tools, from document AI to interfaces that feel as good as they look, and playful side projects: open-data maps, anime trackers, and software that feels more human. Away from the keyboard I'm usually shooting film, watching anime, playing games, or spending time with family in South Africa.
+Outside work I build side projects, like a map of Toronto Bike Share rides and an anime tracker. Away from the keyboard I'm usually shooting film, watching anime, playing games, or spending time with family in South Africa.
 
 <p>
   <a href="https://antoniamugisa.com"><img src="https://img.shields.io/badge/-antoniamugisa.com-262626?style=flat-square&logo=googlechrome&logoColor=f2efe9" alt="Portfolio"></a>
@@ -20,36 +20,36 @@ I like shipping thoughtful tools, from document AI to interfaces that feel as go
   <a href="mailto:antoniamugisa@gmail.com"><img src="https://img.shields.io/badge/-Email-262626?style=flat-square&logo=gmail&logoColor=f2efe9" alt="Email"></a>
 </p>
 
-## ✦ Entry stamps
+## Entry stamps
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <a href="https://antoniamugisa.com/projects/bike-share-toronto"><img src="assets/projects/bike-share-toronto.webp" alt="Toronto Bike Share flow map: glowing cyan and orange ride trails across downtown Toronto at night" width="100%"></a><br>
-      <b>🚲 Toronto Bike Share Flow Map</b><br>
+      <b>Toronto Bike Share Flow Map</b><br>
       More than 23 million real Bike Share Toronto rides, replayed street by street in the browser. DuckDB-WASM queries monthly Parquet files and deck.gl animates every ride over Mapbox. No backend.<br>
-      <sub>React · TypeScript · DuckDB-WASM · deck.gl · Mapbox GL</sub> · <a href="https://antoniamugisa.com/projects/bike-share-toronto/map">Open the map ↗</a>
+      <sub>React · TypeScript · DuckDB-WASM · deck.gl · Mapbox GL</sub> · <a href="https://antoniamugisa.com/projects/bike-share-toronto/map">Open the map</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://antoniamugisa.com/projects/compass-visas"><img src="assets/projects/compass-visas.webp" alt="Compass Visas logo beside two passports" width="100%"></a><br>
-      <b>🛂 Compass Visas Platform</b> · <i>work, in production</i><br>
+      <b>Compass Visas Platform</b> · <i>work, in production</i><br>
       Guided client intake, an employer portal, Stripe agreements, attorney review and AI help with petitions and RFEs. I build it with one other engineer.<br>
-      <sub>React · TypeScript · Express · PostgreSQL · Supabase · Drizzle · Stripe</sub> · <a href="https://antoniamugisa.com/projects/compass-visas">Case study ↗</a>
+      <sub>React · TypeScript · Express · PostgreSQL · Supabase · Drizzle · Stripe</sub> · <a href="https://antoniamugisa.com/projects/compass-visas">Case study</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://antoniamugisa.com/projects/dal-gazette"><img src="assets/projects/dal-gazette-logo.webp" alt="The Dalhousie Gazette logo" width="100%"></a><br>
-      <b>📰 Dal Gazette App</b> · <i>ongoing</i><br>
+      <b>Dal Gazette App</b> · <i>ongoing</i><br>
       A React Native app for Dalhousie's student newspaper. It loads articles straight from the Gazette's WordPress site, works offline, and can read any story aloud.<br>
-      <a href="https://antoniamugisa.com/projects/dal-gazette">Case study ↗</a>
+      <a href="https://antoniamugisa.com/projects/dal-gazette">Case study</a>
     </td>
   </tr>
 </table>
 
 **Smaller stamps:** [Anidojo](https://antoniamugisa.com/projects/anidojo), an anime tracker for searching MyAnimeList, keeping lists, rating shows and writing reviews · [Emotif](https://antoniamugisa.com/projects/emotif), a calendar that asks how you're feeling and uses Gemini to suggest small things to do, 3rd place at the ShiftKey 2025 hackathon.
 
-## ✦ The kit
+## The kit
 
 <sub>languages</sub><br>
 <img src="https://img.shields.io/badge/-TypeScript-262626?style=flat-square&logo=typescript&logoColor=3178C6"/>
@@ -89,17 +89,17 @@ I like shipping thoughtful tools, from document AI to interfaces that feel as go
 <img src="https://img.shields.io/badge/-Netlify-262626?style=flat-square&logo=netlify&logoColor=00C7B7"/>
 <img src="https://img.shields.io/badge/-Cloudflare-262626?style=flat-square&logo=cloudflare&logoColor=F38020"/>
 
-## ✦ Latest entries
+## Latest entries
 
 <!-- latest-entries starts -->
-- 🛠️ [Toronto Bike Share Flow Map](https://antoniamugisa.com/projects/bike-share-toronto): More than 23 million real Bike Share Toronto rides, replayed street by street in the browser. Watch the city move,
-- 🛠️ [Anidojo](https://antoniamugisa.com/projects/anidojo): An anime tracker where you can search all of MyAnimeList, keep lists, rate shows and write reviews other people can vote and comment on.
-- ✍️ [Will AI Change the Whole World?](https://antoniamugisa.com/blog/will-ai-change-the-whole-world): 19 Jan 2026
-- ✍️ [Moloch's Bargain: When AI Optimization Goes Wrong](https://antoniamugisa.com/blog/molochs-bargain-ai-misalignment): 18 Oct 2025
-- ✍️ [Endings Are Just Beginnings](https://antoniamugisa.com/blog/first-post): 1 Oct 2025
+- [Toronto Bike Share Flow Map](https://antoniamugisa.com/projects/bike-share-toronto): More than 23 million real Bike Share Toronto rides, replayed street by street in the browser. Watch the city move, or pick one ride and follow it from dock to dock.
+- [Anidojo](https://antoniamugisa.com/projects/anidojo): An anime tracker where you can search all of MyAnimeList, keep lists, rate shows and write reviews other people can vote and comment on.
+- [Will AI Change the Whole World?](https://antoniamugisa.com/blog/will-ai-change-the-whole-world): 19 Jan 2026
+- [Moloch's Bargain: When AI Optimization Goes Wrong](https://antoniamugisa.com/blog/molochs-bargain-ai-misalignment): 18 Oct 2025
+- [Endings Are Just Beginnings](https://antoniamugisa.com/blog/first-post): 1 Oct 2025
 <!-- latest-entries ends -->
 
-## ✦ On film
+## On film
 
 <a href="https://antoniamugisa.com/photos"><img src="assets/photos/toronto-islands.webp" width="32%" alt="Toronto Islands, shot on film"></a>
 <a href="https://antoniamugisa.com/photos"><img src="assets/photos/under-the-expressway.webp" width="32%" alt="Under the Expressway, shot on film"></a>
