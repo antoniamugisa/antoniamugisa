@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/title-card-dark.svg">
-  <img src="assets/title-card-light.svg" width="100%" alt="Anime-style episode title card. 第1話 (episode 1). antonia mugisa. software engineer, toronto.">
+  <img src="assets/title-card-light.svg" width="100%" alt="Episode title card. episode 1. antonia mugisa. software engineer, toronto.">
 </picture>
 
 Hi, I'm Antonia.
