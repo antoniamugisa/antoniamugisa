@@ -1,0 +1,47 @@
+# Keeps the "Latest entries" list on the profile README in sync with
+# antoniamugisa/my-portfolio (blog posts and projects).
+#
+# Setup:
+#   1. Copy this file to .github/workflows/latest-entries.yml and
+#      scripts/update_latest_entries.py into the antoniamugisa/antoniamugisa repo.
+#   2. If my-portfolio is public, the default GITHUB_TOKEN can read it.
+#      If it is private, add a fine-grained token with read access to
+#      my-portfolio as a repository secret named PORTFOLIO_READ_TOKEN.
+#   3. Settings -> Actions -> General -> Workflow permissions:
+#      allow "Read and write permissions" so the workflow can commit.
+name: Update latest entries
+
+on:
+  schedule:
+    - cron: "0 9 * * 1" # Mondays 09:00 UTC (11:00 SAST)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: antoniamugisa/my-portfolio
+          path: portfolio
+          token: ${{ secrets.PORTFOLIO_READ_TOKEN || github.token }}
+
+      - name: Rebuild the Latest entries block
+        run: python3 scripts/update_latest_entries.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update latest entries"
+          git push
