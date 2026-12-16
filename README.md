@@ -109,3 +109,5 @@ More on [my photo page](https://antoniamugisa.com/photos), and what I'm watching
 ---
 
 <sub>Say hi on <a href="https://www.linkedin.com/in/antoniamugisa/">LinkedIn</a> or <a href="https://x.com/antwomanjjj">X</a> · <a href="https://antoniamugisa.com">antoniamugisa.com</a></sub>
+
+<img src="assets/rooftop.webp" width="100%" alt="Antonia watches the sun set over Toronto from a rooftop. つづく — To be continued…">
