@@ -46,8 +46,6 @@ Outside work I build side projects, like a map of Toronto Bike Share rides and a
   </tr>
 </table>
 
-**Smaller stamps:** [Anidojo](https://antoniamugisa.com/projects/anidojo), an anime tracker for searching MyAnimeList, keeping lists, rating shows and writing reviews · [Emotif](https://antoniamugisa.com/projects/emotif), a calendar that asks how you're feeling and uses Gemini to suggest small things to do, 3rd place at the ShiftKey 2025 hackathon.
-
 ### The kit
 
 <sub>languages</sub><br>
