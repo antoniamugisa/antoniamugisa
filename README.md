@@ -7,13 +7,13 @@ I'm a software engineer at [Compass Visas](https://compassvisas.com), where I he
 Outside work I build side projects, like a map of Toronto Bike Share rides and an anime tracker. Away from the keyboard I'm usually shooting film, watching anime, playing games, or spending time with family in South Africa.
 
 <p>
-  <a href="https://antoniamugisa.com"><img src="https://img.shields.io/badge/-antoniamugisa.com-262626?style=flat-square&logo=googlechrome&logoColor=f2efe9" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/antoniamugisa/"><img src="https://img.shields.io/badge/-LinkedIn-262626?style=flat-square&logo=linkedin&logoColor=f2efe9" alt="LinkedIn"></a>
-  <a href="https://x.com/antwomanjjj"><img src="https://img.shields.io/badge/-%40antwomanjjj-262626?style=flat-square&logo=x&logoColor=f2efe9" alt="X"></a>
-  <a href="mailto:antoniamugisa@gmail.com"><img src="https://img.shields.io/badge/-Email-262626?style=flat-square&logo=gmail&logoColor=f2efe9" alt="Email"></a>
+  <a href="https://antoniamugisa.com"><img src="https://img.shields.io/badge/-antoniamugisa.com-201b17?style=flat-square&logo=googlechrome&logoColor=ffe8c7" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/antoniamugisa/"><img src="https://img.shields.io/badge/-LinkedIn-201b17?style=flat-square&logo=linkedin&logoColor=ffe8c7" alt="LinkedIn"></a>
+  <a href="https://x.com/antwomanjjj"><img src="https://img.shields.io/badge/-%40antwomanjjj-201b17?style=flat-square&logo=x&logoColor=ffe8c7" alt="X"></a>
+  <a href="mailto:antoniamugisa@gmail.com"><img src="https://img.shields.io/badge/-Email-b72b18?style=flat-square&logo=gmail&logoColor=ffe8c7" alt="Email"></a>
 </p>
 
-## Entry stamps
+## Episode 02 — Projects
 
 <table>
   <tr>
@@ -37,12 +37,18 @@ Outside work I build side projects, like a map of Toronto Bike Share rides and a
       A React Native app for Dalhousie's student newspaper. It loads articles straight from the Gazette's WordPress site, works offline, and can read any story aloud.<br>
       <a href="https://antoniamugisa.com/projects/dal-gazette">Case study</a>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://antoniamugisa.com/projects/anidojo"><img src="assets/projects/anidojo.webp" alt="AniDojo" width="100%"></a><br>
+      <b>AniDojo</b><br>
+      An anime tracker I built to keep track of what I watch. Search MyAnimeList, build lists, rate shows and write reviews that other fans can vote on and discuss.<br>
+      <sub>Next.js · TypeScript · Supabase · Tailwind CSS</sub> · <a href="https://antoniamugisa.com/projects/anidojo">Case study</a>
+    </td>
   </tr>
 </table>
 
 **Smaller stamps:** [Anidojo](https://antoniamugisa.com/projects/anidojo), an anime tracker for searching MyAnimeList, keeping lists, rating shows and writing reviews · [Emotif](https://antoniamugisa.com/projects/emotif), a calendar that asks how you're feeling and uses Gemini to suggest small things to do, 3rd place at the ShiftKey 2025 hackathon.
 
-## The kit
+### The kit
 
 <sub>languages</sub><br>
 <img src="https://img.shields.io/badge/-TypeScript-262626?style=flat-square&logo=typescript&logoColor=3178C6"/>
@@ -82,7 +88,7 @@ Outside work I build side projects, like a map of Toronto Bike Share rides and a
 <img src="https://img.shields.io/badge/-Netlify-262626?style=flat-square&logo=netlify&logoColor=00C7B7"/>
 <img src="https://img.shields.io/badge/-Cloudflare-262626?style=flat-square&logo=cloudflare&logoColor=F38020"/>
 
-## Latest entries
+## Episode 03 — Field Notes
 
 <!-- latest-entries starts -->
 - [Toronto Bike Share Flow Map](https://antoniamugisa.com/projects/bike-share-toronto): More than 23 million real Bike Share Toronto rides, replayed street by street in the browser. Watch the city move, or pick one ride and follow it from dock to dock.
@@ -92,7 +98,7 @@ Outside work I build side projects, like a map of Toronto Bike Share rides and a
 - [Endings Are Just Beginnings](https://antoniamugisa.com/blog/first-post): 1 Oct 2025
 <!-- latest-entries ends -->
 
-## On film
+## Episode 04 — On Film
 
 <a href="https://antoniamugisa.com/photos"><img src="assets/photos/toronto-islands.webp" width="32%" alt="Toronto Islands, shot on film"></a>
 <a href="https://antoniamugisa.com/photos"><img src="assets/photos/under-the-expressway.webp" width="32%" alt="Under the Expressway, shot on film"></a>
