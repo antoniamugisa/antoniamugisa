@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/title-card-dark.svg">
-  <img src="assets/title-card-light.svg" width="100%" alt="Episode title card. episode 1. antonia mugisa. software engineer, toronto.">
-</picture>
+<img src="assets/episode-1.webp" width="100%" alt="Episode 1 — Antonia Mugisa, software engineer, Toronto. Manga panels show a film camera, Antonia at her laptop and a run across the Toronto skyline.">
 
 Hi, I'm Antonia.
 
